@@ -63,7 +63,7 @@ docs/ARCHITECTURE.md, docs/TEST_CASES.md
 
 ---------------------------------------------------------------------
 
-# Project Notes (read before the evaluation)
+# Project Notes
 
 ## 1. Which problem does Credence solve?
 Small banks, co-operative societies and local finance offices still use paper registers or Excel sheets.
@@ -113,14 +113,3 @@ background, and gives customers a simple screen for accounts, transfers, stateme
 - JDBC with `PreparedStatement` (prevents SQL injection).
 - Transactions: `setAutoCommit(false)`, `commit()` and `rollback()` so a transfer never half-completes.
 
-## 6. Possible viva questions
-- Why DAO classes? To keep SQL separate from UI and business logic.
-- Why PreparedStatement? Safer (no SQL injection) and faster for repeated queries.
-- What if a transfer fails in the middle? `rollback()` undoes both balance updates.
-- Why synchronized? Two threads should not update the same balance at the same time.
-- Thread vs Runnable? Thread is a class (extend it), Runnable is an interface (implement it). Both are used here.
-- Why abstract class Account? We never create a plain account, it must be Savings or Current.
-- How are passwords protected? Only the SHA-256 hash is stored; login compares hashes.
-- Why are the report methods static and take a List? They do not need the database, so they can be tested directly in `TestRunner`.
-- Stream vs for loop? Both give the same answer; streams describe WHAT we want (sum, group, sort) in fewer lines.
-- Future scope: OTP login, mobile app, email alerts, fixed deposits, ATM module.
