@@ -1,0 +1,18 @@
+# compiled output
+out/
+*.class
+
+# files created while running the app
+statement_*.txt
+accounts_report.csv
+
+# MySQL connector jar (download it yourself, see README)
+lib/*.jar
+
+# IDE folders
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
