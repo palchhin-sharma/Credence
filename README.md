@@ -24,7 +24,7 @@ Java (OOP) + MySQL (JDBC) + Swing UI + Multithreading
 |----------|-----------------|----------|
 | Admin    | admin           | admin123 |
 | Customer | rahul@gmail.com | rahul123 |
-| Customer | sehgalpriya2104@gmailcom | priya123 |
+| Customer | sehgalpriya2104@gmail.com | priya123 |
 | Customer | amit@gmail.com | amit123 |
 | Customer | neha@gmail.com | neha123 |
 
@@ -77,7 +77,7 @@ Credence keeps everything in MySQL, calculates balance / interest / EMI automati
 locks an account after 3 wrong passwords, flags large transactions (Rs.50000 and above) in the
 background, and gives customers a simple screen for accounts, transfers, statements and loan requests.
 
-## 2. What is unique
+## 2. Which things make Credence unique ? 
 1. Interest is credited automatically by a background thread
 2. Fraud watch thread works in the background while the user keeps using the app
 3. Account locks after 3 wrong passwords (admin can unlock)
