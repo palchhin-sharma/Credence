@@ -24,6 +24,9 @@ Java (OOP) + MySQL (JDBC) + Swing UI + Multithreading
 |----------|-----------------|----------|
 | Admin    | admin           | admin123 |
 | Customer | rahul@gmail.com | rahul123 |
+| Customer | sehgalpriya2104@gmailcom | priya123 |
+| Customer | amit@gmail.com | amit123 |
+| Customer | neha@gmail.com | neha123 |
 
 ## How to read the code
 Every file starts with a heading block (purpose + concepts used). Inside the files, section headings
